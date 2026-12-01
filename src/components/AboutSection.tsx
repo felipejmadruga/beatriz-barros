@@ -1,13 +1,19 @@
+import aboutWritingImg from '../assets/about-writing.jpg';
+
 export function AboutSection() {
   return (
     <section className="about-section" id="sobre">
       <div className="page-width about-grid">
-        <div className="about-symbol" aria-hidden="true">
-          <div>“</div>
+        <div className="about-media">
+          <img
+            src={aboutWritingImg}
+            alt="Caderno de anotações, textos impressos e notebook sobre mesa de trabalho"
+            loading="lazy"
+          />
         </div>
         <div className="about-content">
           <h2>
-            <span className="fg-inline-italic">Comunicação</span>
+            <span className="fg-inline-italic">Por que eu escrevo?</span>
           </h2>
           <p>
             A possibilidade de transmitir ideias e conectar mundos que as palavras possuem sempre exerceu um fascínio

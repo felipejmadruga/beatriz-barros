@@ -15,9 +15,6 @@ export function Hero() {
           <br />
         </h1>
         <div className="hero-aside">
-          <p>
-            Criatividade, sensibilidade e estratégia na medida para conectar pessoas, marcas e ideias.
-          </p>
           <a href="#trabalhos" className="text-link">
             Conheça meu trabalho{' '}
             <span className="circle-arrow">

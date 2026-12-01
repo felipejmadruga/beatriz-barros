@@ -7,41 +7,34 @@
     min-height: 500px;
     display: grid;
     grid-template-columns: .9fr 1fr;
-    gap: 110px;
+    gap: 80px;
     align-items: center;
+    padding: 56px 48px;
     background-color: rgb(248, 242, 235);
 }
 
-.about-symbol {
-    color: var(--wine);
-    min-height: 310px;
-    position: relative;
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    align-items: center;
+.about-media {
+    width: 100%;
+    max-width: 360px;
+    aspect-ratio: 4 / 5;
+    justify-self: center;
+    overflow: hidden;
+    border-radius: 4px;
+    border: 1px solid var(--line);
+    background-color: #e9e2d8;
 }
 
-.about-symbol>span:first-child {
-    font-size: 12px;
-    font-family: 'Playfair Display', Georgia, serif;
-    font-style: italic;
-    text-align: center;
-    line-height: 1.3;
+.about-media img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: sepia(14%) saturate(86%) contrast(96%) brightness(98%);
+    transition: transform .4s ease, filter .4s ease;
 }
 
-.about-symbol>div {
-    font-family: Georgia, serif;
-    font-size: 360px;
-    line-height: .8;
-    height: 208px;
-    margin-top: 37px;
-    letter-spacing: -20px;
-}
-
-.about-symbol>span:last-child {
-    font-size: 8px;
-    letter-spacing: 2px;
+.about-media:hover img {
+    transform: scale(1.02);
+    filter: sepia(8%) saturate(92%) contrast(98%) brightness(100%);
 }
 
 .about-content .eyebrow {
