@@ -1,0 +1,32 @@
+{
+  "name": "portfolio-beatriz-barros",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Portfólio profissional de Beatriz Barros — Jornalismo, Assessoria de Imprensa e Copywriting",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "portfolio",
+    "jornalismo",
+    "copywriting",
+    "assessoria-de-imprensa"
+  ],
+  "author": "Beatriz Barros",
+  "license": "MIT",
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.0"
+  }
+}

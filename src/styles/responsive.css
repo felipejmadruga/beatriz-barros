@@ -1,0 +1,421 @@
+@media (min-width: 1500px) {
+    .hero {
+        padding-top: 85px;
+    }
+
+    .hero-grid {
+        padding-block: 35px 65px;
+    }
+}
+
+@media (max-width: 1050px) {
+    .page-width {
+        width: calc(100% - 72px);
+    }
+
+    .hero-grid {
+        grid-template-columns: 1fr 235px;
+        gap: 20px;
+    }
+
+    h1 {
+        font-size: 67px;
+        letter-spacing: -3px;
+    }
+
+    .title-star {
+        width: .65em;
+        height: .65em;
+        margin-left: 10px;
+    }
+
+    .hero-aside p {
+        font-size: 13px;
+    }
+
+    .hero-aside {
+        padding-left: 0;
+    }
+
+    .selected-note {
+        display: none;
+    }
+
+    .art-humana {
+        padding: 23px 26px;
+    }
+
+    .art-humana>p {
+        margin-top: 22px;
+    }
+
+    .about-grid {
+        gap: 55px;
+    }
+
+    .contact-grid h2 {
+        font-size: 51px;
+    }
+
+    .casa-logo {
+        font-size: 33px;
+    }
+
+    .casa-logo>span {
+        font-size: 35px;
+    }
+
+    .casa-paper>p {
+        font-size: 22px;
+    }
+
+    .flower {
+        transform: rotate(20deg) scale(.8);
+        right: 0;
+        top: 30px;
+    }
+}
+
+@media (max-width: 760px) {
+    .page-width {
+        width: calc(100% - 40px);
+    }
+
+    .header {
+        height: 82px;
+        position: relative;
+    }
+
+    .wordmark {
+        font-size: 20px;
+    }
+
+    .mobile-toggle {
+        display: block;
+        font-size: 11px;
+        color: var(--wine);
+    }
+
+    .nav {
+        display: none;
+    }
+
+    .nav-open {
+        display: flex;
+        position: absolute;
+        top: 72px;
+        right: 0;
+        background: #f8f7f3;
+        border: 1px solid var(--line);
+        padding: 25px;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 22px;
+        z-index: 10;
+        box-shadow: 0 10px 20px #302b2910;
+    }
+
+    .hero {
+        padding-top: 39px;
+    }
+
+    .eyebrow {
+        font-size: 8px;
+    }
+
+    .hero-grid {
+        display: block;
+        padding: 23px 0 30px;
+    }
+
+    h1 {
+        font-size: clamp(45px, 9.9vw, 74px);
+        line-height: 1.2;
+        letter-spacing: -2.5px;
+    }
+
+    .title-star {
+        width: .65em;
+        height: .65em;
+        vertical-align: 2px;
+        margin-left: 10px;
+    }
+
+    .hero-aside {
+        margin-top: 27px;
+        display: flex;
+        align-items: end;
+        justify-content: space-between;
+        gap: 15px;
+    }
+
+    .aside-index {
+        display: none;
+    }
+
+    .hero-aside p {
+        margin: 0;
+        font-size: 12px;
+        line-height: 1.75;
+    }
+
+    .desktop-break {
+        display: none;
+    }
+
+    .text-link {
+        font-size: 10px;
+        flex-shrink: 0;
+        gap: 8px;
+        max-width: 135px;
+    }
+
+    .circle-arrow {
+        flex-shrink: 0;
+        width: 25px;
+        height: 25px;
+    }
+
+    .hero-bottom {
+        font-size: 7px;
+        letter-spacing: .8px;
+        padding: 15px 0;
+    }
+
+    .plus {
+        margin: 0 9px;
+    }
+
+    .hero-bottom-right {
+        font-size: 0;
+        gap: 0;
+    }
+
+    .work-section {
+        padding-top: 43px;
+        padding-bottom: 44px;
+    }
+
+    h2 {
+        font-size: 37px;
+        letter-spacing: -1.5px;
+    }
+
+    .section-heading>p {
+        display: none;
+    }
+
+    .section-kicker {
+        font-size: 8px;
+    }
+
+    .filter-row {
+        margin: 24px 0 21px;
+    }
+
+    .filters {
+        gap: 6px;
+    }
+
+    .filter {
+        font-size: 8px;
+        padding: 9px 9px;
+        gap: 6px;
+    }
+
+    .filter span {
+        font-size: 7px;
+    }
+
+    .project-grid {
+        gap: 30px;
+        grid-template-columns: 1fr;
+    }
+
+    .project-art {
+        aspect-ratio: 1.4;
+    }
+
+    .project-meta {
+        margin-top: 14px;
+    }
+
+    .project-title h3 {
+        font-size: 23px;
+    }
+
+    .project-description {
+        font-size: 11px;
+    }
+
+    .art-humana {
+        padding: 27px 30px;
+    }
+
+    .art-humana>p {
+        font-size: clamp(43px, 11vw, 78px);
+        margin-top: 25px;
+    }
+
+    .mock-brand {
+        font-size: 23px;
+    }
+
+    .orbit {
+        width: 250px;
+        height: 250px;
+        right: 0;
+    }
+
+    .casa-logo {
+        font-size: 43px;
+    }
+
+    .casa-logo>span {
+        font-size: 42px;
+    }
+
+    .casa-paper>p {
+        font-size: 26px;
+    }
+
+    .art-essencia>p {
+        font-size: 44px;
+    }
+
+    .flower {
+        transform: rotate(20deg);
+        right: 14px;
+        top: 46px;
+    }
+
+    .demo-note {
+        font-size: 8px;
+        text-align: center;
+        line-height: 1.8;
+        margin-top: 29px;
+    }
+
+    .demo-note>span {
+        flex-shrink: 0;
+    }
+
+    .about-section {
+        padding: 0 0 43px;
+    }
+
+    .about-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .about-symbol {
+        display: none;
+    }
+
+    .about-content h2 {
+        font-size: 41px;
+    }
+
+    .about-content>p {
+        font-size: 13px;
+        max-width: none;
+    }
+
+    .expertise>span {
+        font-size: 9px;
+    }
+
+    .contact-section {
+        padding-top: 43px;
+        padding-bottom: 32px;
+    }
+
+    .contact-grid {
+        margin: 23px 0;
+        gap: 10px;
+    }
+
+    .contact-grid h2 {
+        font-size: clamp(32px, 7.3vw, 49px);
+        letter-spacing: -1.5px;
+    }
+
+    .contact-circle {
+        width: 55px;
+        height: 55px;
+        margin: 0;
+    }
+
+    .contact-circle svg {
+        width: 25px;
+        height: 25px;
+    }
+
+    .contact-bottom {
+        align-items: start;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .contact-bottom p {
+        font-size: 11px;
+    }
+
+    .email-button {
+        font-size: 14px;
+    }
+
+    .contact-placeholder {
+        text-align: left;
+    }
+
+    .footer {
+        flex-wrap: wrap;
+        gap: 17px;
+        padding-block: 25px;
+    }
+
+    .footer>span {
+        order: 3;
+        width: 100%;
+        font-size: 8px;
+    }
+
+    .footer>a:last-child {
+        font-size: 8px;
+        margin-left: auto;
+    }
+
+    .modal-backdrop {
+        padding: 15px;
+    }
+
+    .dialog-content {
+        padding: 26px 24px;
+    }
+
+    .dialog-content h2 {
+        font-size: 31px;
+    }
+
+    .project-dialog .project-art {
+        aspect-ratio: 1.5;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        transition: none !important;
+    }
+}
+
+a.project-card {
+    display: block
+}

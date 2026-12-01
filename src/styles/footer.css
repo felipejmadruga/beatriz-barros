@@ -1,0 +1,19 @@
+.footer {
+    border-top: 1px solid var(--line);
+    padding-top: 27px;
+    padding-bottom: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.footer .wordmark {
+    font-size: 17px;
+}
+
+.footer>span,
+.footer>a:last-child {
+    font-size: 9px;
+    color: #82796e;
+}

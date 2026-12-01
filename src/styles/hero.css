@@ -1,0 +1,140 @@
+.hero {
+    height: 400px;
+    padding-top: 64px;
+    background-color: rgba(254, 241, 224, .37);
+}
+
+.eyebrow {
+    font-size: 10px;
+    letter-spacing: 1.7px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.tiny-line {
+    width: 25px;
+    height: 1px;
+    background: var(--wine);
+}
+
+.hero-grid {
+    display: grid;
+    grid-template-columns: 1fr 292px;
+    gap: 40px;
+    padding: 26px 0 51px;
+    align-items: end;
+}
+
+h1 {
+    position: relative;
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: clamp(65px, 6.7vw, 98px);
+    line-height: 1.15;
+    letter-spacing: -4.5px;
+    font-weight: 400;
+}
+
+h1 em,
+h2 em {
+    color: var(--wine);
+    font-weight: 400;
+}
+
+.hero h1 .fg-inline-bold {
+    font-weight: 700;
+}
+
+.hero h1 .fg-inline-italic {
+    font-style: italic;
+    color: var(--wine);
+}
+
+.hero h1 .fg-inline-font-normal {
+    font-weight: 400;
+}
+
+.contact-grid .fg-inline-italic {
+    font-style: italic;
+    color: var(--wine);
+}
+
+.title-star {
+    display: inline-block;
+    color: var(--wine);
+    width: .75em;
+    height: .75em;
+    vertical-align: 3px;
+    margin-left: 20px;
+}
+
+.hero-aside {
+    padding: 0 0 8px 8px;
+}
+
+.aside-index {
+    font-size: 9px;
+    letter-spacing: 1.5px;
+    color: #968e85;
+}
+
+.hero-aside p {
+    font-size: 15px;
+    line-height: 1.85;
+    margin: 21px 0 22px;
+    color: #69645e;
+}
+
+.text-link {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    font-size: 12px;
+    color: var(--wine);
+    font-weight: 500;
+}
+
+.circle-arrow {
+    display: grid;
+    place-items: center;
+    width: 32px;
+    height: 32px;
+    border: 1px solid #bea5a8;
+    border-radius: 50%;
+    transition: transform .2s;
+}
+
+.text-link:hover .circle-arrow {
+    transform: translateX(5px);
+}
+
+.circle-arrow svg {
+    width: 16px;
+}
+
+.hero-bottom {
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+    padding: 18px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 9px;
+    letter-spacing: 1.25px;
+}
+
+.plus {
+    margin: 0 16px;
+    color: var(--wine);
+    font-size: 14px;
+}
+
+.hero-bottom-right {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    font-size: 11px;
+    color: var(--muted);
+    letter-spacing: 0;
+}
