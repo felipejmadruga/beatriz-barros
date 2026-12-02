@@ -1,4 +1,4 @@
-export type ArtworkType = 'editorial' | 'humana' | 'casa' | 'essencia';
+export type ArtworkType = 'editorial' | 'cotai' | 'moderna' | 'houz';
 
 export interface Project {
   id: number;
@@ -10,6 +10,5 @@ export interface Project {
   details: string;
   deliverables: string[];
   artwork: ArtworkType;
-  externalUrl?: string;
+  externalUrl: string;
 }
-

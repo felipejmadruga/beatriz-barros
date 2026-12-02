@@ -1,12 +1,13 @@
 import apetiteCover from '../assets/apetite-cover.jpg';
+import houzCover from '../assets/houz-cover.jpg';
+import modernaCover from '../assets/moderna-cover.jpg';
 import type { Project } from '../types/project';
 
 interface ProjectArtworkProps {
   project: Project;
-  showTag?: boolean;
 }
 
-export function ProjectArtwork({ project, showTag = true }: ProjectArtworkProps) {
+export function ProjectArtwork({ project }: ProjectArtworkProps) {
   switch (project.artwork) {
     case 'editorial':
       return (
@@ -14,70 +15,28 @@ export function ProjectArtwork({ project, showTag = true }: ProjectArtworkProps)
           <img src={apetiteCover} alt={project.name} loading="lazy" />
         </div>
       );
-    case 'humana':
+    case 'cotai':
       return (
-        <div className="project-art art-humana">
-          <span className="mock-brand">
-            humana<span>®</span>
-          </span>
-          <div className="orbit orbit-one" />
-          <div className="orbit orbit-two" />
-          <p>
-            O futuro
+        <div className="project-art art-cotai">
+          <p className="cotai-headline">
+            <span className="cotai-accent">CotAI:</span>{' '}
+            <span className="cotai-light">inovação que</span>
             <br />
-            é mais
-            <br />
-            <em>humano.</em>
+            <span className="cotai-bold">impulsiona a saúde</span>
           </p>
-          <span className="art-caption">CONEXÕES REAIS. NOVAS POSSIBILIDADES.</span>
-          {showTag && <span className="art-tag">COPYWRITING</span>}
         </div>
       );
-    case 'casa':
+    case 'moderna':
       return (
-        <div className="project-art art-casa">
-          <div className="casa-paper">
-            <span className="casa-logo">
-              casa
-              <br />
-              aberta<span>↗</span>
-            </span>
-            <div className="paper-rule" />
-            <p>
-              Um lugar para
-              <br />
-              novas histórias.
-            </p>
-            <span className="paper-small">ENCONTROS, IDEIAS E OUTRAS POSSIBILIDADES.</span>
-          </div>
-          {showTag && <span className="art-tag">ASSESSORIA DE IMPRENSA</span>}
+        <div className="project-art art-moderna">
+          <img src={modernaCover} alt={project.name} loading="lazy" />
         </div>
       );
-    case 'essencia':
+    case 'houz':
       return (
-        <div className="project-art art-essencia">
-          <span className="essencia-brand">
-            essência<span>®</span>
-          </span>
-          <div className="flower">
-            <i />
-            <i />
-            <i />
-            <i />
-          </div>
-          <p>
-            menos ruído.
-            <br />
-            <em>mais sentido.</em>
-          </p>
-          {showTag && <span className="art-tag">COPYWRITING</span>}
-          <span className="essencia-note">
-            O QUE IMPORTA
-            <br />
-            VEM DE DENTRO.
-          </span>
+        <div className="project-art art-cover">
+          <img src={houzCover} alt={project.name} loading="lazy" />
         </div>
       );
   }
 }
-
