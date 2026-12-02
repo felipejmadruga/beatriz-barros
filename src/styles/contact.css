@@ -1,6 +1,7 @@
 .contact-section {
-    padding-top: 77px;
-    padding-bottom: 55px;
+    width: 100%;
+    padding-top: 80px;
+    padding-bottom: 64px;
 }
 
 .contact-section>.eyebrow {
@@ -60,17 +61,26 @@
 
 .contact-bottom p {
     color: var(--muted);
-    font-size: 12px;
-    line-height: 1.9;
+    font-size: var(--text-base);
+    line-height: var(--leading-body);
+    max-width: var(--measure-body);
 }
 
 .email-button {
     display: flex;
     align-items: center;
     gap: 17px;
-    font-size: 15px;
-    border-bottom: 1px solid #c4b8ac;
-    padding-bottom: 7px;
+    font-size: 18px;
+    font-weight: 500;
+    color: var(--ink);
+    border-bottom: 1.5px solid var(--wine);
+    padding-bottom: 8px;
+    transition: color .2s, border-color .2s;
+}
+
+.email-button:hover {
+    color: var(--wine);
+    border-bottom-color: var(--wine-dark);
 }
 
 .contact-placeholder {

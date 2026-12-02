@@ -1,12 +1,13 @@
 .hero {
-    height: 400px;
-    padding-top: 64px;
-    background-color: rgba(254, 241, 224, .37);
+    width: 100%;
+    min-height: 380px;
+    padding-block: 64px 56px;
+    background-color: var(--bg-hero);
 }
 
 .eyebrow {
-    font-size: 10px;
-    letter-spacing: 1.7px;
+    font-size: var(--text-xs);
+    letter-spacing: 0.08em;
     font-weight: 600;
     display: flex;
     align-items: center;
@@ -20,11 +21,15 @@
 }
 
 .hero-grid {
-    display: grid;
-    grid-template-columns: 1fr 292px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
     gap: 40px;
-    padding: 26px 0 51px;
-    align-items: end;
+    padding: 20px 0 36px;
+}
+
+.hero-grid h1 {
+    max-width: 780px;
 }
 
 h1 {
@@ -70,7 +75,8 @@ h2 em {
 }
 
 .hero-aside {
-    padding: 0 0 8px 8px;
+    flex-shrink: 0;
+    padding: 0 0 8px 0;
 }
 
 .aside-index {
@@ -87,26 +93,30 @@ h2 em {
 }
 
 .text-link {
-    display: flex;
+    display: inline-flex;
     align-items: center;
-    gap: 20px;
-    font-size: 12px;
+    gap: 14px;
+    font-size: var(--text-base);
     color: var(--wine);
     font-weight: 500;
+    transition: color .2s;
 }
 
 .circle-arrow {
     display: grid;
     place-items: center;
-    width: 32px;
-    height: 32px;
-    border: 1px solid #bea5a8;
+    width: 38px;
+    height: 38px;
+    border: 1.5px solid #a9868b;
     border-radius: 50%;
-    transition: transform .2s;
+    transition: transform .25s ease, background-color .25s ease, border-color .25s ease, color .25s ease;
 }
 
 .text-link:hover .circle-arrow {
     transform: translateX(5px);
+    background-color: var(--wine);
+    border-color: var(--wine);
+    color: var(--bg-surface);
 }
 
 .circle-arrow svg {

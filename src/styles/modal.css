@@ -49,7 +49,8 @@
 }
 
 .dialog-content>.eyebrow {
-    font-size: 8px;
+    font-size: var(--text-xs);
+    letter-spacing: 0.08em;
     color: var(--wine);
 }
 
@@ -59,13 +60,13 @@
 }
 
 .dialog-content p {
-    font-size: 13px;
-    line-height: 1.9;
+    font-size: var(--text-base);
+    line-height: var(--leading-body);
     color: var(--muted);
 }
 
 .dialog-content h3 {
-    font-size: 12px;
+    font-size: var(--text-sm);
     font-weight: 600;
     margin-top: 25px;
 }
@@ -79,8 +80,8 @@
     display: flex;
     align-items: center;
     gap: 12px;
-    font-size: 12px;
-    padding: 8px 0;
+    font-size: var(--text-sm);
+    padding: 10px 0;
     border-bottom: 1px solid var(--line);
 }
 
@@ -90,8 +91,8 @@
 }
 
 .dialog-note {
-    font-size: 9px;
+    font-size: var(--text-xs);
     line-height: 1.6;
     display: block;
-    color: #94877b;
+    color: var(--muted);
 }

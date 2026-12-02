@@ -1,19 +1,38 @@
 .footer {
+    width: 100%;
+    background-color: var(--bg-base);
     border-top: 1px solid var(--line);
-    padding-top: 27px;
-    padding-bottom: 30px;
+    padding-block: 32px;
+}
+
+.footer-inner {
     display: flex;
     align-items: center;
-    justify-content: space-between;
-    gap: 25px;
+    justify-content: flex-end;
+    gap: 24px;
 }
 
 .footer .wordmark {
     font-size: 17px;
 }
 
-.footer>span,
-.footer>a:last-child {
-    font-size: 9px;
-    color: #82796e;
+.footer-inner > span,
+.footer .back-to-top {
+    font-size: var(--text-base);
+    line-height: var(--leading-body);
+    font-weight: 500;
+    color: var(--ink);
+}
+
+.footer .back-to-top {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 0;
+    transition: color .2s, transform .2s;
+}
+
+.footer .back-to-top:hover {
+    color: var(--wine);
+    transform: translateY(-2px);
 }

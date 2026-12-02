@@ -2,8 +2,8 @@ import { ArrowIcon, StarIcon } from './Icons';
 
 export function Hero() {
   return (
-    <section className="hero page-width">
-      <div className="hero-grid">
+    <section className="hero">
+      <div className="container hero-grid">
         <h1>
           Uma boa história começa com a palavra{' '}
           <span className="fg-inline-bold">

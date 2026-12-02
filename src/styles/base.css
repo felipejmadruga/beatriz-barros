@@ -14,12 +14,46 @@ html {
     -webkit-text-size-adjust: 100%
 }
 
+:root {
+    /* Paleta editorial original */
+    --bg-base: rgb(240, 237, 234);
+    --bg-surface: #f8f7f3;
+    --bg-hero: rgba(254, 241, 224, 0.37);
+    --bg-work: rgba(228, 219, 206, 0.34);
+    --bg-about: rgb(248, 242, 235);
+    --ink: #302b29;
+    --wine: #713743;
+    --wine-dark: #512630;
+    --muted: #5c554e;
+    --muted-soft: #6b635b;
+    --line: #dedbd4;
+
+    /* Tipografia */
+    --font-sans: 'DM Sans', sans-serif;
+    --font-display: 'Manrope', sans-serif;
+    --font-serif: 'Playfair Display', Georgia, serif;
+
+    /* Escala tipográfica */
+    --text-xs: 0.75rem;      /* 12px - tags e subtítulos em caixa alta */
+    --text-sm: 0.875rem;     /* 14px */
+    --text-nav: 0.9375rem;   /* 15px - links da navbar */
+    --text-base: 1rem;       /* 16px - corpo de texto e rodapé */
+    --text-md: 1.0625rem;    /* 17px - corpo de texto editorial */
+    --text-card-title: 1.375rem; /* 22px - títulos dos cards */
+    --leading-body: 1.65;
+    --measure-body: 55ch;
+
+    /* Layout */
+    --container-max: 1140px;
+    --container-pad: 24px;
+}
+
 body {
-    background: #f8f7f3;
-    color: #302b29;
-    font-family: 'DM Sans', sans-serif;
+    background: var(--bg-base);
+    color: var(--ink);
+    font-family: var(--font-sans);
     -webkit-font-smoothing: antialiased;
-    line-height: inherit
+    line-height: inherit;
 }
 
 h1,
@@ -70,20 +104,19 @@ a:focus-visible {
 
 
 
-:root {
-    --wine: #713743;
-    --muted: #79746e;
-    --line: #dedbd4;
-}
-
-.page-width {
-    width: calc(100% - 112px);
-    max-width: 1328px;
+.container {
+    width: 100%;
+    max-width: var(--container-max);
     margin-inline: auto;
+    padding-inline: var(--container-pad);
 }
 
-.site,
-.site>main,
-.site>.header {
-    background-color: rgb(240, 237, 234);
+.site {
+    width: 100%;
+    background-color: var(--bg-base);
+}
+
+.site > main,
+.site > .header {
+    width: 100%;
 }

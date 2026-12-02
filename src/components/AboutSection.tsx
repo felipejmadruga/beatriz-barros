@@ -3,7 +3,7 @@ import aboutWritingImg from '../assets/about-writing.jpg';
 export function AboutSection() {
   return (
     <section className="about-section" id="sobre">
-      <div className="page-width about-grid">
+      <div className="container about-grid">
         <div className="about-media">
           <img
             src={aboutWritingImg}
